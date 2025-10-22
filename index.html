@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Correlation Study JS App</title>
+  <script src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jstat/1.9.4/jstat.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Correlation Study: Body weight vs Daily energy requirements</h2>
+  <div class="controls panel">
+    <label for="speciesSelect">Sample from species:</label>
+    <select id="speciesSelect">
+      <option value="red">Red</option>
+      <option value="orange">Orange</option>
+      <option value="green">Green</option>
+      <option value="blue">Blue</option>
+    </select>
+    <button id="collectBtn">Collect one more point</button>
+    <button id="collect10Btn">Collect 10 points</button>
+    <button id="testBtn">Test correlation (selected species)</button>
+    <button id="resetSpeciesBtn">Reset selected species</button>
+    <button id="resetAllBtn">Reset ALL</button>
+  </div>
+
+  <div id="plot" class="panel"></div>
+
+  <div class="panel info">
+    <div id="statsOutput">No test run yet.</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
